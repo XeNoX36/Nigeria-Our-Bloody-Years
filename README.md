@@ -1,13 +1,10 @@
 # Nigeria-Our-Bloody-Years
 35 years of conflict deaths in Nigeria (1990-2025) and the stories behind the peaks.
 
-# Nigeria: Our Bloodiest Years
+# Nigeria: Our Bloodiest Years 
 
-<p align="center">
-  <a href="https://youtu.be/tEuG6qy202Y?si=n7_xJD67v_Agjr3h">
-    <img src="https://youtube.com" alt="Nigeria: Our Bloodiest Years | 35 Years of Conflict Deaths (1990–2025)" width="600">
-  </a>
-</p>
+https://github.com/user-attachments/assets/440f4382-4494-4f38-a52e-6a32e489dbcb
+
 
 ### Putting a human face on 35 years of conflict-related deaths in Nigeria (1990–2025)
 
