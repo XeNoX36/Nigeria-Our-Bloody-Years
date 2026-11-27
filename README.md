@@ -3,6 +3,12 @@
 
 # Nigeria: Our Bloodiest Years
 
+<p align="center">
+  <a href="https://youtu.be/tEuG6qy202Y?si=n7_xJD67v_Agjr3h">
+    <img src="https://youtube.com" alt="Nigeria: Our Bloodiest Years | 35 Years of Conflict Deaths (1990–2025)" width="600">
+  </a>
+</p>
+
 ### Putting a human face on 35 years of conflict-related deaths in Nigeria (1990–2025)
 
 > *"Behind every number is a person, a family and a community."*
